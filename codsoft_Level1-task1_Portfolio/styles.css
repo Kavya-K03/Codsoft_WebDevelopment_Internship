@@ -1,0 +1,149 @@
+/* General */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background: #f9f9f9;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Header */
+header {
+    background: #222;
+    color: #fff;
+    padding: 10px 0;
+}
+
+header .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.nav-menu a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero-section {
+    background: #4a90e2;
+    color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.cta-button {
+    background: #fff;
+    color: #4a90e2;
+    padding: 10px 20px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* Sections */
+.section {
+    padding: 40px 20px;
+    background: #fff;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* About */
+.about-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.profile-photo {
+    max-width: 200px;
+    border-radius: 50%;
+}
+
+/* Skills */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.skill-category {
+    background: #f3f3f3;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+/* Projects */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.project-item {
+    background: #f3f3f3;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+/* Achievements */
+.achievements-grid {
+    display: grid;
+    gap: 20px;
+}
+
+/* Resume Button */
+.download-btn {
+    background: #4a90e2;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* Contact */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.contact-card {
+    background: #f3f3f3;
+    padding: 15px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+/* Footer */
+.footer {
+    background: #222;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
